@@ -4,11 +4,9 @@
 
 <p align="center">
   Sou desenvolvedora full-stack 👩‍💻<br/>
-  Trabalho no <b>Wemob</b> com infraestrutura de recarga de veículos elétricos ⚡🚗<br/>
-  Curto muito automação, integração de sistemas e criar workflows que deixam tudo mais simples 🔌<br/>
+  Trabalho no <b>WEMOB</b>, uma aplicação para infraestrutura de recarga de veículos elétricos ⚡🚗<br/>
   No dia a dia construo portais web, apps mobile, backend e ferramentas internas 🧩<br/>
-  Estudo <b>Engenharia de Software</b> na Católica de Santa Catarina 🎓<br/>
-  Quando não estou codando, provavelmente estou olhando pro céu ou pensando em galáxias 🌌🔭
+  Estudo <b>Engenharia de Software</b> na Católica de Santa Catarina 🎓
 </p>
 
 <h3 align="center">Stack 🚀</h3>
@@ -38,13 +36,4 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=heloisaFogaca&locale=pt_BR&background=0d0a1f&border=6d28d9&stroke=6d28d9&ring=a855f7&fire=f9a8d4&currStreakNum=f9a8d4&sideNums=c084fc&currStreakLabel=e9d5ff&sideLabels=e9d5ff&dates=94a3b8&border_radius=10" />
-</p>
-
-<h3 align="center">Projetos em destaque ✨</h3>
-
-<p align="center">
-  <a href="https://github.com/heloisaFogaca/MODASHOP---N3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=heloisaFogaca&repo=MODASHOP---N3&bg_color=0d0a1f&title_color=f9a8d4&icon_color=c084fc&text_color=e9d5ff&border_color=6d28d9&border_radius=10" /></a>
-  <a href="https://github.com/PrieTorres/correctio-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PrieTorres&repo=correctio-app&bg_color=0d0a1f&title_color=f9a8d4&icon_color=c084fc&text_color=e9d5ff&border_color=6d28d9&border_radius=10" /></a>
-  <a href="https://github.com/heloisaFogaca/GerenciadorEscolar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=heloisaFogaca&repo=GerenciadorEscolar&bg_color=0d0a1f&title_color=f9a8d4&icon_color=c084fc&text_color=e9d5ff&border_color=6d28d9&border_radius=10" /></a>
-  <a href="https://github.com/Catolica-Tech-Academy-Hub/codequest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Catolica-Tech-Academy-Hub&repo=codequest&bg_color=0d0a1f&title_color=f9a8d4&icon_color=c084fc&text_color=e9d5ff&border_color=6d28d9&border_radius=10" /></a>
 </p>
