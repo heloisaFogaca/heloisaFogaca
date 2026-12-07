@@ -3,12 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=heloisaFogaca&color=a855f7&style=flat&label=Visitas" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FheloisaFogaca&query=%24.public_repos&label=Repos&color=ec4899&style=flat" />
-  <img src="https://img.shields.io/github/followers/heloisaFogaca?label=Seguidores&color=38bdf8&style=flat" />
-</p>
-
-<p align="center">
   Sou desenvolvedora full-stack 👩‍💻 e trabalho no <b>Wemob</b> com infraestrutura de recarga de veículos elétricos ⚡🚗.
   Curto muito automação, integração de sistemas e criar workflows que deixam tudo mais simples 🔌.
   No dia a dia construo portais web, apps mobile, backend e ferramentas internas 🧩.
