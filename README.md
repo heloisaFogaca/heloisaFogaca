@@ -30,10 +30,10 @@
 <h3 align="center">Minhas estatísticas 🪐</h3>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=heloisaFogaca&show_icons=true&locale=pt-br&bg_color=0d0a1f&title_color=f9a8d4&icon_color=c084fc&text_color=e9d5ff&border_color=6d28d9&ring_color=a855f7&border_radius=10" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heloisaFogaca&layout=compact&locale=pt-br&bg_color=0d0a1f&title_color=f9a8d4&text_color=e9d5ff&border_color=6d28d9&border_radius=10" />
+  <img height="180" src="./cards/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="180" src="./cards/linguagens.svg" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=heloisaFogaca&locale=pt_BR&background=0d0a1f&border=6d28d9&stroke=6d28d9&ring=a855f7&fire=f9a8d4&currStreakNum=f9a8d4&sideNums=c084fc&currStreakLabel=e9d5ff&sideLabels=e9d5ff&dates=94a3b8&border_radius=10" />
+  <img src="./cards/sequencia.svg" alt="Sequência de contribuições" />
 </p>
