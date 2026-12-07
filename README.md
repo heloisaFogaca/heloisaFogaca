@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  Sou desenvolvedora full-stack 👩‍💻 e trabalho no <b>Wemob</b> com infraestrutura de recarga de veículos elétricos ⚡🚗.
-  Curto muito automação, integração de sistemas e criar workflows que deixam tudo mais simples 🔌.
-  No dia a dia construo portais web, apps mobile, backend e ferramentas internas 🧩.
-  Estudo <b>Engenharia de Software</b> na Católica de Santa Catarina 🎓 e, quando não estou codando,
-  provavelmente estou olhando pro céu ou pensando em galáxias 🌌🔭.
+  Sou desenvolvedora full-stack 👩‍💻<br/>
+  Trabalho no <b>Wemob</b> com infraestrutura de recarga de veículos elétricos ⚡🚗<br/>
+  Curto muito automação, integração de sistemas e criar workflows que deixam tudo mais simples 🔌<br/>
+  No dia a dia construo portais web, apps mobile, backend e ferramentas internas 🧩<br/>
+  Estudo <b>Engenharia de Software</b> na Católica de Santa Catarina 🎓<br/>
+  Quando não estou codando, provavelmente estou olhando pro céu ou pensando em galáxias 🌌🔭
 </p>
 
 <h3 align="center">Stack 🚀</h3>
