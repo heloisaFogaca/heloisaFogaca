@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Heloísa Fogaça" width="100%" />
+  <img src="./banner.svg" alt="Oi, eu sou a Heloísa" width="100%" />
 </p>
 
 <p align="center">
