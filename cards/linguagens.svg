@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="195" viewBox="0 0 300 195" role="img" aria-label="Linguagens mais usadas">
+  <style>
+    .t{font:600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#f9a8d4}
+    .l{font:600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e9d5ff}
+    .v{font:700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e9d5ff}
+    .s{font:400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#a5a3c2}
+    .in{animation:in .6s ease-out both}
+    @keyframes in{from{opacity:0}to{opacity:1}}
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="194" rx="10" fill="#0d0a1f" stroke="#6d28d9"/>
+  
+  <text x="25" y="36" class="t in">Linguagens mais usadas</text>
+  
+  <g class="in" style="animation-delay:150ms" transform="translate(25, 62)">
+    <text x="0" y="0" class="s" style="fill:#e9d5ff">Java</text>
+    <text x="250" y="0" text-anchor="end" class="s">72,57%</text>
+    <rect x="0" y="6" width="250" height="7" rx="3.5" fill="#2a2350"/>
+    <rect x="0" y="6" width="181.4" height="7" rx="3.5" fill="#b07219"/>
+  </g>
+  <g class="in" style="animation-delay:270ms" transform="translate(25, 88)">
+    <text x="0" y="0" class="s" style="fill:#e9d5ff">C++</text>
+    <text x="250" y="0" text-anchor="end" class="s">10,59%</text>
+    <rect x="0" y="6" width="250" height="7" rx="3.5" fill="#2a2350"/>
+    <rect x="0" y="6" width="26.5" height="7" rx="3.5" fill="#f34b7d"/>
+  </g>
+  <g class="in" style="animation-delay:390ms" transform="translate(25, 114)">
+    <text x="0" y="0" class="s" style="fill:#e9d5ff">CMake</text>
+    <text x="250" y="0" text-anchor="end" class="s">8,42%</text>
+    <rect x="0" y="6" width="250" height="7" rx="3.5" fill="#2a2350"/>
+    <rect x="0" y="6" width="21.1" height="7" rx="3.5" fill="#DA3434"/>
+  </g>
+  <g class="in" style="animation-delay:510ms" transform="translate(25, 140)">
+    <text x="0" y="0" class="s" style="fill:#e9d5ff">JavaScript</text>
+    <text x="250" y="0" text-anchor="end" class="s">5,45%</text>
+    <rect x="0" y="6" width="250" height="7" rx="3.5" fill="#2a2350"/>
+    <rect x="0" y="6" width="13.6" height="7" rx="3.5" fill="#f1e05a"/>
+  </g>
+  <g class="in" style="animation-delay:630ms" transform="translate(25, 166)">
+    <text x="0" y="0" class="s" style="fill:#e9d5ff">HTML</text>
+    <text x="250" y="0" text-anchor="end" class="s">2,97%</text>
+    <rect x="0" y="6" width="250" height="7" rx="3.5" fill="#2a2350"/>
+    <rect x="0" y="6" width="7.4" height="7" rx="3.5" fill="#e34c26"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-label="Estatísticas do GitHub">
+  <style>
+    .t{font:600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#f9a8d4}
+    .l{font:600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e9d5ff}
+    .v{font:700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e9d5ff}
+    .s{font:400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#a5a3c2}
+    .in{animation:in .6s ease-out both}
+    @keyframes in{from{opacity:0}to{opacity:1}}
+  </style>
+  <rect x="0.5" y="0.5" width="466" height="194" rx="10" fill="#0d0a1f" stroke="#6d28d9"/>
+  
+  <text x="25" y="36" class="t in">Estatísticas da Heloísa no GitHub</text>
+  
+  <g class="in" style="animation-delay:150ms" transform="translate(25, 62)">
+    <g transform="translate(0,-12)"><path d="M8 1.5l1.9 4 4.4.5-3.3 3 .9 4.3L8 11.1 4.1 13.3 5 9 1.7 6l4.4-.5z" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-linejoin="round"/></g>
+    <text x="25" y="0" class="l">Total de estrelas:</text>
+    <text x="205" y="0" class="v">2</text>
+  </g>
+  <g class="in" style="animation-delay:270ms" transform="translate(25, 87)">
+    <g transform="translate(0,-12)"><circle cx="8" cy="8" r="6.2" fill="none" stroke="#c084fc" stroke-width="1.4"/><path d="M8 4.5V8l2.5 1.6" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="25" y="0" class="l">Commits em 2026:</text>
+    <text x="205" y="0" class="v">89</text>
+  </g>
+  <g class="in" style="animation-delay:390ms" transform="translate(25, 112)">
+    <g transform="translate(0,-12)"><circle cx="4" cy="3.5" r="1.8" fill="none" stroke="#c084fc" stroke-width="1.4"/><circle cx="4" cy="12.5" r="1.8" fill="none" stroke="#c084fc" stroke-width="1.4"/><circle cx="12" cy="12.5" r="1.8" fill="none" stroke="#c084fc" stroke-width="1.4"/><path d="M4 5.3v5.4M12 10.7V6a2 2 0 0 0-2-2H7.5M9 2.5L7.5 4 9 5.5" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="25" y="0" class="l">Pull requests:</text>
+    <text x="205" y="0" class="v">45</text>
+  </g>
+  <g class="in" style="animation-delay:510ms" transform="translate(25, 137)">
+    <g transform="translate(0,-12)"><circle cx="8" cy="8" r="6.2" fill="none" stroke="#c084fc" stroke-width="1.4"/><circle cx="8" cy="8" r="1.6" fill="#c084fc"/></g>
+    <text x="25" y="0" class="l">Issues:</text>
+    <text x="205" y="0" class="v">18</text>
+  </g>
+  <g class="in" style="animation-delay:630ms" transform="translate(25, 162)">
+    <g transform="translate(0,-12)"><path d="M3 2.5h8.5a1 1 0 0 1 1 1v10H4.5A1.5 1.5 0 0 1 3 12V2.5zM3 12a1.5 1.5 0 0 1 1.5-1.5h8" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-linejoin="round"/></g>
+    <text x="25" y="0" class="l">Contribuiu em:</text>
+    <text x="205" y="0" class="v">3</text>
+  </g>
+  <g transform="translate(385, 112)">
+    <circle r="40" fill="none" stroke="#a855f7" stroke-opacity=".2" stroke-width="6"/>
+    <circle r="40" fill="none" stroke="#a855f7" stroke-width="6" stroke-linecap="round"
+      stroke-dasharray="251.33" stroke-dashoffset="183.58" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" from="251.33" to="183.58" dur="1.2s" fill="freeze"/>
+    </circle>
+    <text y="8" text-anchor="middle" style="font:800 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e9d5ff">B-</text>
+  </g>
+</svg>
