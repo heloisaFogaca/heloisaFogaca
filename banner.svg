@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05010f"/>
+      <stop offset="50%" stop-color="#120a2e"/>
+      <stop offset="100%" stop-color="#050b1f"/>
+    </linearGradient>
+    <radialGradient id="neb1" cx="25%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#6d28d9" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neb2" cx="75%" cy="70%" r="40%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#be185d" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neb3" cx="55%" cy="20%" r="35%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#fbcfe8"/>
+      <stop offset="40%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="50%" stop-color="#f9a8d4"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="front" clipPathUnits="userSpaceOnUse"><rect x="600" y="150" width="300" height="60"/></clipPath>
+    <style>
+      .tw{animation:tw 3s ease-in-out infinite}
+      .d1{animation-delay:.5s}.d2{animation-delay:1s}.d3{animation-delay:1.5s}.d4{animation-delay:2s}.d5{animation-delay:2.5s}
+      @keyframes tw{0%,100%{opacity:1}50%{opacity:.2}}
+      .shoot{animation:shoot 6s linear infinite;opacity:0}
+      @keyframes shoot{0%{transform:translate(0,0);opacity:0}3%{opacity:1}12%{transform:translate(380px,160px);opacity:0}100%{transform:translate(380px,160px);opacity:0}}
+      .float{animation:fl 6s ease-in-out infinite}
+      @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      .title{font:700 44px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif}
+      .sub{font:500 18px 'Fira Code',Consolas,'Courier New',monospace;letter-spacing:1px}
+      .fade{animation:fade 2s ease-out both}
+      .fade2{animation:fade 2s ease-out .6s both}
+      @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    </style>
+  </defs>
+
+  <rect width="900" height="300" rx="16" fill="url(#sky)"/>
+  <rect width="900" height="300" rx="16" fill="url(#neb1)"/>
+  <rect width="900" height="300" rx="16" fill="url(#neb2)"/>
+  <rect width="900" height="300" rx="16" fill="url(#neb3)"/>
+
+  <!-- estrelas pequenas -->
+  <g fill="#fff">
+    <circle cx="40" cy="30" r="1"/><circle cx="95" cy="80" r="0.8"/><circle cx="150" cy="22" r="1.2" class="tw"/>
+    <circle cx="210" cy="60" r="0.7"/><circle cx="260" cy="250" r="1" class="tw d2"/><circle cx="320" cy="40" r="0.9"/>
+    <circle cx="380" cy="270" r="0.8"/><circle cx="430" cy="25" r="1.1" class="tw d3"/><circle cx="500" cy="280" r="0.9"/>
+    <circle cx="560" cy="45" r="0.7"/><circle cx="610" cy="255" r="1.2" class="tw d1"/><circle cx="660" cy="30" r="0.8"/>
+    <circle cx="720" cy="270" r="1"/><circle cx="780" cy="40" r="0.9" class="tw d4"/><circle cx="860" cy="90" r="1"/>
+    <circle cx="870" cy="250" r="0.8"/><circle cx="25" cy="200" r="1" class="tw d5"/><circle cx="70" cy="265" r="0.8"/>
+    <circle cx="120" cy="170" r="0.6"/><circle cx="180" cy="285" r="0.9"/><circle cx="830" cy="180" r="0.7"/>
+    <circle cx="350" cy="110" r="0.6"/><circle cx="540" cy="230" r="0.6"/><circle cx="470" cy="70" r="0.7" class="tw d2"/>
+    <circle cx="610" cy="120" r="0.6"/><circle cx="240" cy="140" r="0.6"/><circle cx="700" cy="110" r="0.7"/>
+    <circle cx="15" cy="110" r="0.7"/><circle cx="890" cy="20" r="0.8"/><circle cx="300" cy="200" r="0.6" class="tw d4"/>
+  </g>
+  <!-- estrelas brilhantes em cruz -->
+  <g fill="#fde68a" class="tw d1">
+    <path d="M45 235 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2z"/>
+  </g>
+  <g fill="#bae6fd" class="tw d3">
+    <path d="M820 230 l1.6 6 6 1.6 -6 1.6 -1.6 6 -1.6 -6 -6 -1.6 6 -1.6z"/>
+  </g>
+  <g fill="#fbcfe8" class="tw d5">
+    <path d="M560 95 l1.4 5 5 1.4 -5 1.4 -1.4 5 -1.4 -5 -5 -1.4 5 -1.4z"/>
+  </g>
+
+  <!-- estrela cadente -->
+  <g class="shoot">
+    <line x1="80" y1="20" x2="180" y2="62" stroke="url(#shoot)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- planeta com anel -->
+  <g class="float">
+    <circle cx="745" cy="150" r="95" fill="url(#glow)"/>
+    <g transform="rotate(-18 745 150)">
+      <ellipse cx="745" cy="150" rx="105" ry="22" fill="none" stroke="#f9a8d4" stroke-opacity="0.35" stroke-width="6"/>
+    </g>
+    <circle cx="745" cy="150" r="58" fill="url(#planet)"/>
+    <path d="M700 135 q45 -12 92 4" stroke="#fdf4ff" stroke-opacity="0.25" stroke-width="5" fill="none"/>
+    <path d="M693 160 q52 -8 103 6" stroke="#3b0764" stroke-opacity="0.35" stroke-width="6" fill="none"/>
+    <g transform="rotate(-18 745 150)">
+      <ellipse cx="745" cy="150" rx="105" ry="22" fill="none" stroke="#f9a8d4" stroke-opacity="0.85" stroke-width="6" clip-path="url(#front)"/>
+    </g>
+    <circle cx="640" cy="70" r="9" fill="#7dd3fc" opacity="0.9"/>
+    <circle cx="637" cy="67" r="3" fill="#e0f2fe" opacity="0.8"/>
+  </g>
+
+  <!-- texto -->
+  <g class="fade">
+    <text x="60" y="140" class="title" fill="url(#txt)">Oi, eu sou a Helô 🪐</text>
+  </g>
+  <g class="fade2">
+    <text x="62" y="180" class="sub" fill="#c4b5fd">&lt;desenvolvedora full-stack /&gt;</text>
+    <text x="62" y="210" class="sub" fill="#94a3b8" style="font-size:15px">automação • integrações • mobilidade elétrica ⚡</text>
+  </g>
+</svg>
