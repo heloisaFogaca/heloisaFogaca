@@ -19,7 +19,7 @@
   <g class="in" style="animation-delay:270ms" transform="translate(25, 87)">
     <g transform="translate(0,-12)"><circle cx="8" cy="8" r="6.2" fill="none" stroke="#c084fc" stroke-width="1.4"/><path d="M8 4.5V8l2.5 1.6" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-linecap="round"/></g>
     <text x="25" y="0" class="l">Commits em 2026:</text>
-    <text x="205" y="0" class="v">89</text>
+    <text x="205" y="0" class="v">97</text>
   </g>
   <g class="in" style="animation-delay:390ms" transform="translate(25, 112)">
     <g transform="translate(0,-12)"><circle cx="4" cy="3.5" r="1.8" fill="none" stroke="#c084fc" stroke-width="1.4"/><circle cx="4" cy="12.5" r="1.8" fill="none" stroke="#c084fc" stroke-width="1.4"/><circle cx="12" cy="12.5" r="1.8" fill="none" stroke="#c084fc" stroke-width="1.4"/><path d="M4 5.3v5.4M12 10.7V6a2 2 0 0 0-2-2H7.5M9 2.5L7.5 4 9 5.5" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
@@ -39,8 +39,8 @@
   <g transform="translate(385, 112)">
     <circle r="40" fill="none" stroke="#a855f7" stroke-opacity=".2" stroke-width="6"/>
     <circle r="40" fill="none" stroke="#a855f7" stroke-width="6" stroke-linecap="round"
-      stroke-dasharray="251.33" stroke-dashoffset="183.58" transform="rotate(-90)">
-      <animate attributeName="stroke-dashoffset" from="251.33" to="183.58" dur="1.2s" fill="freeze"/>
+      stroke-dasharray="251.33" stroke-dashoffset="182.87" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" from="251.33" to="182.87" dur="1.2s" fill="freeze"/>
     </circle>
     <text y="8" text-anchor="middle" style="font:800 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e9d5ff">B-</text>
   </g>
