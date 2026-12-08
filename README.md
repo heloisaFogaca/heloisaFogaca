@@ -1,5 +1,3 @@
-![Banner](./banner.svg)
-
 ### Oi, eu sou a Heloísa 🪐
 `desenvolvedora full-stack` · automação · integrações · mobilidade elétrica
 
