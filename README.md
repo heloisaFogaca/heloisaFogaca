@@ -1,7 +1,7 @@
 ### Oi, eu sou a Heloísa
 
-Desenvolvedora full-stack no **WEMOB**, trabalhando com infraestrutura de recarga de veículos elétricos ⚡<br/>
-Estudante de Engenharia de Software na Católica SC 🎓
+Desenvolvedora full-stack no **WEMOB**, trabalhando com infraestrutura de recarga de veículos elétricos <br/>
+Estudante de Engenharia de Software na Católica SC 
 
 #### Stack
 
